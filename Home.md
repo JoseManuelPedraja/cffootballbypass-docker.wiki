@@ -1,6 +1,6 @@
 # CF Football Bypass — Wiki
 
-Bienvenido a la documentación de **CF Football Bypass Panel v3.0**.
+Bienvenido a la documentación de **CF Football Bypass Panel**.
 
 Panel web para evitar automáticamente los bloqueos por IP de Cloudflare durante las retransmisiones de fútbol en España.
 
